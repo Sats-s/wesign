@@ -28,7 +28,7 @@ $categories_result = $conn->query($categories_query);
             <div class="row align-items-center">
                 <div class="col-lg-6">
                     <h1 class="display-3 fw-bold mb-4">WESIGN</h1>
-                    <p class="lead mb-4">Kami menyediakan jasa desain digital lengkap untuk kebutuhan digital, dan branding bisnis Anda dengan kualitas terbaik dan harga kompetitif.</p>
+                    <p class="lead mb-4">Kami menyuguhkan jasa desain digital lengkap untuk kebutuhan digital, dan branding bisnis Anda dengan kualitas terbaik dan harga kompetitif.</p>
                     <div class="d-flex gap-3">
                         <a href="catalog.php" class="btn btn-primary btn-lg">Lihat Katalog</a>
                         <a href="contact.php" class="btn btn-outline-light btn-lg">Hubungi Kami</a>
